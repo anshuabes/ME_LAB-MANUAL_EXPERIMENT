@@ -1,0 +1,68 @@
+body {
+    font-family: Arial;
+    background-color: white;
+}
+
+/* Main container */
+.container {
+    background-color: #f2f2f2;
+    border: 2px solid black;
+    width: 80%;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    font-size: 20px;
+}
+
+/* Product grid */
+.product {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+/* Product card */
+.card {
+    background-color: white;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 2px 2px 8px lightgray;
+    border-radius: 5px;
+}
+
+/* Product name */
+h3 {
+    font-size: 16px;
+}
+
+/* Product details */
+p {
+    font-size: 12px;
+}
+
+/* Price */
+h4 {
+    font-size: 14px;
+}
+
+/* Tablet screen */
+@media screen and (max-width: 1024px) {
+
+    .product {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+/* Mobile screen */
+@media screen and (max-width: 600px) {
+
+    .product {
+        grid-template-columns: 1fr;
+    }
+
+}
